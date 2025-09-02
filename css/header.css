@@ -1,0 +1,195 @@
+
+
+:root{
+    --color-white: #fff;
+    --color-lowopacity-white: #c5c5c51f;
+    --color-light-gray: #9e9e9e;
+    --color-gray: gray;
+    --color-pop-up:rgb(59, 59, 59);
+}
+
+header{
+    width: 100%;
+    height: 80px;
+
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--color-gray);
+}
+
+/* LEFT PART */
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+.left i:first-child{
+    color: var(--color-light-gray);
+    font-size: 15px;
+    border: 1px solid var(--color-light-gray);
+    padding: 7px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.fa-github{
+    color: var(--color-white);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.left p{
+    font-size: 18px;
+    color: var(--color-white);
+     cursor: pointer;   
+     padding: 3px;
+}
+
+/* RIGHT PART */
+
+.right{
+    display: flex;
+    align-items: center;
+
+    color: var(--color-white);
+    gap: 20px;
+}
+
+/* Search bar */
+
+.search-bar{
+    border: 1px solid gray;
+    padding: 5px 4px;
+    width: 250px;
+    border-radius: 5px;
+
+}
+
+.search-bar input{
+    background-color: transparent;
+    outline: transparent;
+    border: none;
+    width: 90%;
+    color: var(--color-white);
+}
+
+.search-bar i{
+    color: var(--color-light-gray);
+}
+
+/* right side icons */
+
+.robot-caret{
+    border: 1px solid var(--color-gray);
+    padding: 5px;
+    border-radius: 5px;
+    position: relative;
+    
+}
+
+.fa-robot{
+    color: var(--color-light-gray);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.robot-caret .fa-caret-down{
+    color: var(--color-light-gray);
+    font-size: 15px;
+    border-left: 1px solid var(--color-gray);
+    cursor: pointer;
+}
+
+.chat-copilot, .plus-create-new, .your-pull-request{
+    position: absolute;
+    top: 50px;
+    left: -5px;
+    padding: 5px;
+    border-radius: 4px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--color-pop-up);
+    color: var(--color-white);
+    white-space: nowrap;
+    font-size: 12px;
+
+    transition: opacity 0.15s;
+    opacity: 0;
+}
+
+.robot-caret:hover > .chat-copilot,
+.plus-caret:hover > .plus-create-new,
+.only-pull:hover > .your-pull-request{ 
+    opacity: 1;
+}
+
+.open-copilot{
+    position: absolute;
+    top: 60px;
+    white-space: inherit;
+}
+
+.vertical-bar{
+    background-color: var(--color-gray);
+    height: 26px;
+    width: 2px;
+}
+
+.plus-caret{
+    border: 1px solid var(--color-gray);
+    padding: 5px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.fa-plus, .fa-caret-down{
+    font-size: 15px;
+    color: var(--color-light-gray);
+    cursor: pointer;
+}
+
+
+.only-pull{
+    border: 1px solid var(--color-gray);
+    border-radius: 5px;
+    padding: 5px;
+    color: var(--color-light-gray);
+    cursor: pointer;
+
+    position: relative;
+}
+
+.right-div-photo img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+/* PROPRIEDADE HOVER TODAS AS CLASSES */
+
+.left i:first-child, .fa-github,
+.left p, .robot-caret, .plus-caret,
+.left i:first-child, .only-pull{
+    transition: background-color;
+}
+
+
+
+
+.left i:first-child:hover, .fa-github:hover,
+.left p:hover, .robot-caret:hover, .plus-caret:hover, .only-pull:hover {
+    background-color: var(--color-lowopacity-white);
+}
+

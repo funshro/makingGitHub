@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <!--Criação do header -->
+    <header>
+        <div class="left">
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-brands fa-github"></i>
+            <p>Dashboard</p>
+        </div>
+        <div class="right">
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Type / to search">
+            </div>
+            <div class="robot-caret">
+                <i class="fa-solid fa-robot"></i>
+                <i class="fa-solid fa-caret-down"></i>
+                <div class="chat-copilot">Chat with Copilot</div>
+            </div>
+            <div class="vertical-bar"></div>
+            <div class="plus-caret">
+                <i class="fa-solid fa-plus"></i>
+                <i class="fa-solid fa-caret-down"></i>
+                <div class="plus-create-new">Create new...</div>
+            </div>
+            <div class="only-pull">
+                <i class="fa-solid fa-code-pull-request"></i>
+                <div class="your-pull-request">Your pull request</div>
+            </div>
+            <div class="right-div-photo">
+                <img src="src/rafael-photo.jpeg" alt="user-photo">
+            </div>
+        </div>
+    </header>
+
+    <!-- Criação sidebar -->
+    <aside>
+        <div class="top">
+
+            <div class="top-title">
+                <p>
+                    Top repositories
+                </p>
+                <button>
+                    <i class="fa-solid fa-book"></i>
+                    <span>New</span>
+                </button>
+            </div>
+
+            <div class="search-repository">
+                <input type="text" placeholder="Find a repository...">
+            </div>
+
+            <div class="your-repositories">
+                <!-- Inserir dados com js -->
+            </div>
+
+            <div class="show-more">
+                <p>
+                    Show more
+                </p>
+            </div>
+
+        </div>
+
+        <div class="bottom">
+            <p class="bottom-paragraph">Recent activity</p>
+            <div class="bottom-pull-request">
+                <i class="fa-solid fa-code-pull-request"></i>
+                <div class="bottom-text">
+                    <a href="#" class="link-info">kevinbarbim/M9-Suplementos</a>
+                    <a href="" style="font-size: 14px;">Create README.md</a>
+                    
+                    <!-- Pop up fork -->
+                    <div class="pop-up-pull-request">
+                        <div class="pop-up-top">
+                            <i class="fa-solid fa-book"></i>
+                            <p>kevinbarbim/M9-Suplementos</p>
+                            <span class="pop-up-status">Public</span>
+                        </div>
+                        <div class="pop-up-bottom">
+                            <div class="type-repository">
+                                <div></div>
+                                <p>HTML</p>
+                            </div>
+                            <div class="numbers-stars">
+                                <i class="fa-regular fa-star"></i>
+                                <p>1</p>
+                            </div>
+                            <div class="fork-icon">
+                                <i class="fa-solid fa-code-fork"></i>
+                                <p>1</p>
+                            </div>
+                            <p>Update on Jun 22</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <div class="main-div">
+            <div class="right-side-main">
+
+                <div class="main-top">
+                    <div class="main-title">
+                        <h1>Home</h1>
+                    </div>
+                    <div class="main-search-bar">
+                        <input type="text" placeholder="Ask Copilot">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        <div>send</div>
+                    </div>
+                    <div class="main-suggestions">
+                        <div class="first-suggestion">
+                            <i class="fa-regular fa-circle-dot"></i>
+                            <p>Suggest next step for an issue</p>
+                        </div>
+                        <div class="second-suggestion">
+                            <i class="fa-regular fa-circle-dot"></i>
+                            <p>Create an issue for a bug</p>
+                        </div>
+                        <div class="third-suggestion">
+                            <i class="fa-solid fa-rocket"></i>
+                            <p>Create a profile README for me</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main-content">
+                    <div class="title-filter">
+                        <h2>Feed</h2>
+                        <button>
+                            <i class="fa-solid fa-filter"></i>
+                            <p>Filter</p>
+                        </button>
+                    </div>
+                    <div class="box-info">
+                        <div class="box-info-title">
+                            <i class="fa-solid fa-chart-column"></i>
+                            <p>Trending repositories</p>
+                            <p>&#183;</p>
+                            <a href="">See more</a>
+                        </div>
+                        <div class="box-info-config">
+                            <i class="fas fa-ellipsis"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-side-infos">
+                
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
