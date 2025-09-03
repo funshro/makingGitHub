@@ -5,6 +5,7 @@
     --color-light-gray: #9e9e9e;
     --color-gray: rgba(128, 128, 128, 0.329);
     --color-pop-up:rgb(59, 59, 59);
+    --link-color: rgb(13, 97, 207);
 }
 
 main{
@@ -44,7 +45,7 @@ main{
 }
 
 .main-search-bar:focus-within{
-    border: 1px solid rgb(13, 97, 207);
+    border: 1px solid var(--link-color);
 }
 
 .main-search-bar input{
@@ -122,7 +123,7 @@ main{
 }
 
 .title-filter h2{
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 500;
 }
 
@@ -138,4 +139,104 @@ main{
     padding: 7px;
     border-radius: 5px;
     cursor: pointer;
+}
+
+.title-filter button i{
+    color: var(--color-light-gray);
+}
+
+.box-info {
+    margin-top: 10px;
+    border: 1px solid var(--color-gray);
+    padding: 15px;
+
+}
+
+
+.container-box-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.box-info-title{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--color-light-gray);
+}
+
+.dot-div{
+    font-size: 25px;
+}
+
+.box-info-title a{
+    color: var(--link-color);
+}
+
+.box-info-config i{
+    color: var(--color-light-gray);
+    cursor: pointer;
+}
+
+.container-box-middle{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img-title{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.img-title p{
+    font-size: 14px;
+}
+
+.text-box-container{
+    margin-bottom: 30px;
+}
+
+.text-box-container p{
+    font-size: 15px;
+}
+
+.container-box-bottom{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.star-number-container{
+    display: flex;
+    align-items: center;
+    color: var(--color-light-gray);
+    font-size: 14px;
+    gap: 5px;
+}
+
+.star-number-container i{
+    cursor: pointer;
+}
+
+.paragraph-container-bottom{
+    font-size: 14px;
+}
+
+.nothing-paragraph{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nothing{
+    width: 10px;
+    height: 10px;
+    background-color: rgb(38, 124, 30);
+    border-radius: 10px;
 }
